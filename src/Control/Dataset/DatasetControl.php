@@ -149,7 +149,7 @@ class DatasetControl extends DataControl implements MainComponent
 			}
 		}
 		$this->template->showFilter = $showFilter;
-		if ($this->dataset->itemsPerPage && $this->shouldRetrieveItems) {
+		if ($this->shouldRetrieveItems) {
 			$count = $this->getCurrentCount();
 			$term = $this->dataset->search ? $this->getComponent('searchForm')->term : null;
 			$this->template->term = $term;
